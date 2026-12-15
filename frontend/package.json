@@ -23,7 +23,7 @@
     "firebase": "^13.5.1",
     "firebase-functions": "^7.4.0",
     "html-to-image": "^1.11.13",
-    "i18next": "^26.4.2",
+    "i18next": "^27.2.12",
     "i18next-browser-languagedetector": "^8.3.1",
     "qrcode.react": "^4.2.0",
     "react": "^19.3.1",
